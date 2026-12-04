@@ -1,184 +1,185 @@
 {
- "source": "नेपाल राष्ट्र बैंक",
- "sourceUrl": "https://www.nrb.org.np/forex/",
- "rateDate": "2026-12-03",
- "fetchedAt": "2026-12-03T11:31:19.304Z",
+ "source": "अन्तर्राष्ट्रिय बजार दर (ExchangeRate-API)",
+ "sourceUrl": "https://www.exchangerate-api.com",
+ "mid": true,
+ "rateDate": "2026-12-04",
+ "fetchedAt": "2026-12-04T07:53:33.948Z",
  "items": [
-  {
-   "iso3": "INR",
-   "name": "Indian Rupee",
-   "unit": 100,
-   "buy": 160,
-   "sell": 160.15,
-   "prevBuy": 160
-  },
   {
    "iso3": "USD",
    "name": "U.S. Dollar",
    "unit": 1,
-   "buy": 148.48,
-   "sell": 149.08,
-   "prevBuy": 147.71
+   "buy": 148.94,
+   "sell": 148.94,
+   "prevBuy": 148.48
   },
   {
    "iso3": "EUR",
    "name": "European Euro",
    "unit": 1,
-   "buy": 161.31,
-   "sell": 161.96,
-   "prevBuy": 161.27
+   "buy": 160.98,
+   "sell": 160.98,
+   "prevBuy": 161.31
   },
   {
    "iso3": "GBP",
    "name": "UK Pound Sterling",
    "unit": 1,
-   "buy": 193.27,
-   "sell": 194.05,
-   "prevBuy": 193.3
+   "buy": 193.01,
+   "sell": 193.01,
+   "prevBuy": 193.27
   },
   {
-   "iso3": "CHF",
-   "name": "Swiss Franc",
-   "unit": 1,
-   "buy": 174.87,
-   "sell": 175.57,
-   "prevBuy": 176.03
+   "iso3": "INR",
+   "name": "Indian Rupee",
+   "unit": 100,
+   "buy": 160,
+   "sell": 160,
+   "prevBuy": 160
   },
   {
    "iso3": "AUD",
    "name": "Australian Dollar",
    "unit": 1,
-   "buy": 98.47,
-   "sell": 98.87,
-   "prevBuy": 98.21
+   "buy": 98.63,
+   "sell": 98.63,
+   "prevBuy": 98.47
   },
   {
    "iso3": "CAD",
    "name": "Canadian Dollar",
    "unit": 1,
-   "buy": 104.15,
-   "sell": 104.57,
-   "prevBuy": 103.59
-  },
-  {
-   "iso3": "SGD",
-   "name": "Singapore Dollar",
-   "unit": 1,
-   "buy": 114.71,
-   "sell": 115.17,
-   "prevBuy": 114.48
+   "buy": 104.3,
+   "sell": 104.3,
+   "prevBuy": 104.15
   },
   {
    "iso3": "JPY",
    "name": "Japanese Yen",
    "unit": 10,
-   "buy": 9.2,
-   "sell": 9.24,
-   "prevBuy": 9.25
+   "buy": 9.26,
+   "sell": 9.26,
+   "prevBuy": 9.2
   },
   {
    "iso3": "CNY",
    "name": "Chinese Yuan",
    "unit": 1,
-   "buy": 22.29,
-   "sell": 22.38,
-   "prevBuy": 22.17
-  },
-  {
-   "iso3": "SAR",
-   "name": "Saudi Arabian Riyal",
-   "unit": 1,
-   "buy": 39.56,
-   "sell": 39.72,
-   "prevBuy": 39.36
-  },
-  {
-   "iso3": "QAR",
-   "name": "Qatari Riyal",
-   "unit": 1,
-   "buy": 40.73,
-   "sell": 40.9,
-   "prevBuy": 40.52
-  },
-  {
-   "iso3": "THB",
-   "name": "Thai Baht",
-   "unit": 1,
-   "buy": 4.36,
-   "sell": 4.38,
-   "prevBuy": 4.36
+   "buy": 22.33,
+   "sell": 22.33,
+   "prevBuy": 22.29
   },
   {
    "iso3": "AED",
    "name": "UAE Dirham",
    "unit": 1,
-   "buy": 40.43,
-   "sell": 40.59,
-   "prevBuy": 40.21
+   "buy": 40.56,
+   "sell": 40.56,
+   "prevBuy": 40.43
+  },
+  {
+   "iso3": "QAR",
+   "name": "Qatari Riyal",
+   "unit": 1,
+   "buy": 40.92,
+   "sell": 40.92,
+   "prevBuy": 40.73
+  },
+  {
+   "iso3": "SAR",
+   "name": "Saudi Arabian Riyal",
+   "unit": 1,
+   "buy": 39.72,
+   "sell": 39.72,
+   "prevBuy": 39.56
+  },
+  {
+   "iso3": "KWD",
+   "name": "Kuwaiti Dinar",
+   "unit": 1,
+   "buy": 475.29,
+   "sell": 475.29,
+   "prevBuy": 479.97
+  },
+  {
+   "iso3": "BHD",
+   "name": "Bahrain Dinar",
+   "unit": 1,
+   "buy": 396.2,
+   "sell": 396.2,
+   "prevBuy": 393.79
+  },
+  {
+   "iso3": "OMR",
+   "name": "Omani Rial",
+   "unit": 1,
+   "buy": 387.3,
+   "sell": 387.3,
+   "prevBuy": 385.65
   },
   {
    "iso3": "MYR",
    "name": "Malaysian Ringgit",
    "unit": 1,
-   "buy": 35.67,
-   "sell": 35.81,
-   "prevBuy": 35.74
+   "buy": 35.68,
+   "sell": 35.68,
+   "prevBuy": 35.67
   },
   {
    "iso3": "KRW",
    "name": "South Korean Won",
    "unit": 100,
-   "buy": 11.18,
-   "sell": 11.22,
-   "prevBuy": 11.14
+   "buy": 11.29,
+   "sell": 11.29,
+   "prevBuy": 11.18
+  },
+  {
+   "iso3": "SGD",
+   "name": "Singapore Dollar",
+   "unit": 1,
+   "buy": 114.92,
+   "sell": 114.92,
+   "prevBuy": 114.71
+  },
+  {
+   "iso3": "HKD",
+   "name": "Hong Kong Dollar",
+   "unit": 1,
+   "buy": 18.99,
+   "sell": 18.99,
+   "prevBuy": 18.95
+  },
+  {
+   "iso3": "CHF",
+   "name": "Swiss Franc",
+   "unit": 1,
+   "buy": 174.89,
+   "sell": 174.89,
+   "prevBuy": 174.87
   },
   {
    "iso3": "SEK",
    "name": "Swedish Kroner",
    "unit": 1,
-   "buy": 14.41,
-   "sell": 14.46,
+   "buy": 14.35,
+   "sell": 14.35,
    "prevBuy": 14.41
   },
   {
    "iso3": "DKK",
    "name": "Danish Kroner",
    "unit": 1,
-   "buy": 21.58,
-   "sell": 21.67,
+   "buy": 21.55,
+   "sell": 21.55,
    "prevBuy": 21.58
   },
   {
-   "iso3": "HKD",
-   "name": "Hong Kong Dollar",
+   "iso3": "THB",
+   "name": "Thai Baht",
    "unit": 1,
-   "buy": 18.95,
-   "sell": 19.03,
-   "prevBuy": 18.84
-  },
-  {
-   "iso3": "KWD",
-   "name": "Kuwaity Dinar",
-   "unit": 1,
-   "buy": 479.97,
-   "sell": 481.91,
-   "prevBuy": 477.79
-  },
-  {
-   "iso3": "BHD",
-   "name": "Bahrain Dinar",
-   "unit": 1,
-   "buy": 393.79,
-   "sell": 395.39,
-   "prevBuy": 391.75
-  },
-  {
-   "iso3": "OMR",
-   "name": "Omani Rial",
-   "unit": 1,
-   "buy": 385.65,
-   "sell": 387.21,
-   "prevBuy": 383.65
+   "buy": 4.39,
+   "sell": 4.39,
+   "prevBuy": 4.36
   }
  ]
 }
