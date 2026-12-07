@@ -1,6 +1,6 @@
 {
  "source": "radio-browser.info",
- "fetchedAt": "2026-12-06T21:51:16.747Z",
+ "fetchedAt": "2026-12-07T03:27:33.798Z",
  "items": [
   {
    "id": "d9b11ab6-74f0-4be0-a104-2e68c1ee3c4f",
@@ -27,12 +27,12 @@
    "tags": ""
   },
   {
-   "id": "1f34d031-6894-49ac-b4d3-e176850920aa",
-   "name": "Radio Kantipur FM 96.1 MHz",
-   "stream": "https://radio-broadcast.ekantipur.com/stream",
+   "id": "5638e14e-6971-4b21-9626-6a9404ed7b56",
+   "name": "Radio Audio",
+   "stream": "https://stream.zeno.fm/fvrx47wpg0quv",
    "favicon": "",
-   "city": "",
-   "tags": ""
+   "city": "Bagmati",
+   "tags": "entertainment,music,pop"
   },
   {
    "id": "3e78590f-ab9c-4e13-a512-189a17a54965",
@@ -43,17 +43,25 @@
    "tags": "entertainment,news,pop,talk"
   },
   {
-   "id": "5638e14e-6971-4b21-9626-6a9404ed7b56",
-   "name": "Radio Audio",
-   "stream": "https://stream.zeno.fm/fvrx47wpg0quv",
+   "id": "1f34d031-6894-49ac-b4d3-e176850920aa",
+   "name": "Radio Kantipur FM 96.1 MHz",
+   "stream": "https://radio-broadcast.ekantipur.com/stream",
    "favicon": "",
-   "city": "Bagmati",
-   "tags": "entertainment,music,pop"
+   "city": "",
+   "tags": ""
   },
   {
    "id": "698c1427-ca23-4940-910d-75af1b17e76c",
    "name": "Nepali Radio Network",
    "stream": "https://www.hamropatro.com/api/radio/stream/560",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "fb7bf67a-71da-4254-87ce-ffcca66cdfe8",
+   "name": "BBC World Service English",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5639388954361856",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -67,9 +75,9 @@
    "tags": ""
   },
   {
-   "id": "fb7bf67a-71da-4254-87ce-ffcca66cdfe8",
-   "name": "BBC World Service English",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5639388954361856",
+   "id": "f7d8a07a-21dc-40cf-82fe-ac8483e364c3",
+   "name": "Butwal FM",
+   "stream": "https://streaming.softnep.net:10994/;stream.nsv",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -91,30 +99,6 @@
    "tags": "himalaya,nepal"
   },
   {
-   "id": "d8764a21-8dc3-453b-89d3-70671f691555",
-   "name": "24 Nepali Online Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5648733377134592",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "d5b88768-385c-443f-8f86-af45f96b8b37",
-   "name": "Radio Sambridha Nepal (Nesdo Fm) (92.6)",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5712961207271424",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "f7d8a07a-21dc-40cf-82fe-ac8483e364c3",
-   "name": "Butwal FM",
-   "stream": "https://streaming.softnep.net:10994/;stream.nsv",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
    "id": "6c4ff524-1915-425d-a136-94afb6939503",
    "name": "Radio Audio Full Time Comedy",
    "stream": "https://www.hamropatro.com/api/radio/stream/16",
@@ -123,9 +107,9 @@
    "tags": ""
   },
   {
-   "id": "3e2e793d-0dc0-4cdd-b03d-adc252e0c662",
-   "name": "Image FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/9",
+   "id": "d8764a21-8dc3-453b-89d3-70671f691555",
+   "name": "24 Nepali Online Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5648733377134592",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -137,6 +121,14 @@
    "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftligradio.org&size=128",
    "city": "Nepal",
    "tags": "nepal,np,rest-asia"
+  },
+  {
+   "id": "6852f6c3-f0a4-4f74-87b3-63c566d4e953",
+   "name": "Swadesh FM",
+   "stream": "https://radio.garden/api/ara/content/listen/ApPqIXdm/channel.mp3?1700834587158",
+   "favicon": "https://www.hamropatro.com/favicon.ico",
+   "city": "",
+   "tags": ""
   },
   {
    "id": "6c0eecb0-e8bf-44ce-9c7b-17eca6d95b8c",
@@ -155,57 +147,17 @@
    "tags": ""
   },
   {
-   "id": "b36f7c22-2678-4338-8100-dfc7afe5c8e5",
-   "name": "Daman FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5118707611205632",
+   "id": "d5b88768-385c-443f-8f86-af45f96b8b37",
+   "name": "Radio Sambridha Nepal (Nesdo Fm) (92.6)",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5712961207271424",
    "favicon": "",
    "city": "",
    "tags": ""
   },
   {
-   "id": "4053d4ae-0c32-4d22-baeb-15e65aa8ea3e",
-   "name": "Jayaprithvi FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5668801058177024",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "ef4cff42-bf79-4781-9123-7333b574247f",
-   "name": "Itahari FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5704214992912384",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "aca58b51-603c-4fd5-9d14-bc914ae35510",
-   "name": "Radio Kathmandu",
-   "stream": "https://www.hamropatro.com/api/radio/stream/592",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "6852f6c3-f0a4-4f74-87b3-63c566d4e953",
-   "name": "Swadesh FM",
-   "stream": "https://radio.garden/api/ara/content/listen/ApPqIXdm/channel.mp3?1700834587158",
-   "favicon": "https://www.hamropatro.com/favicon.ico",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "7c738df1-a57e-433f-bb48-7cae94edd73e",
-   "name": "Nepali Sanchar Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/160",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "8620f316-926d-4696-ba8a-90294c9612e2",
-   "name": "Nepali Online Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/1754975892132",
+   "id": "3e2e793d-0dc0-4cdd-b03d-adc252e0c662",
+   "name": "Image FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/9",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -219,9 +171,33 @@
    "tags": ""
   },
   {
-   "id": "b76fedcc-e49a-48b9-a091-ca54ffae81bf",
-   "name": "Radio Jugar FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5098565154111488",
+   "id": "b36f7c22-2678-4338-8100-dfc7afe5c8e5",
+   "name": "Daman FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5118707611205632",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "08e1646d-886f-4383-b5be-03fed535292e",
+   "name": "BBC Nepali 103 MHz",
+   "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_nepali_radio",
+   "favicon": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/nepali/images/icons/icon-128x128.png",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "4053d4ae-0c32-4d22-baeb-15e65aa8ea3e",
+   "name": "Jayaprithvi FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5668801058177024",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "680b7512-e8f8-4ab9-9922-57479b828d58",
+   "name": "Music City",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5685532208136192",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -243,14 +219,6 @@
    "tags": ""
   },
   {
-   "id": "08e1646d-886f-4383-b5be-03fed535292e",
-   "name": "BBC Nepali 103 MHz",
-   "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_nepali_radio",
-   "favicon": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/nepali/images/icons/icon-128x128.png",
-   "city": "",
-   "tags": ""
-  },
-  {
    "id": "bf789fb5-da18-420a-9bcb-0a7aa73885c1",
    "name": "Siddhartha  FM",
    "stream": "https://www.hamropatro.com/api/radio/stream/5664612039000064",
@@ -259,9 +227,25 @@
    "tags": ""
   },
   {
-   "id": "680b7512-e8f8-4ab9-9922-57479b828d58",
-   "name": "Music City",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5685532208136192",
+   "id": "ef4cff42-bf79-4781-9123-7333b574247f",
+   "name": "Itahari FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5704214992912384",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "aca58b51-603c-4fd5-9d14-bc914ae35510",
+   "name": "Radio Kathmandu",
+   "stream": "https://www.hamropatro.com/api/radio/stream/592",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "f0f976ed-9e7a-4cb5-b998-02588569f130",
+   "name": "Radio Kalaiya",
+   "stream": "https://www.hamropatro.com/api/radio/stream/638",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -275,9 +259,17 @@
    "tags": "nepal,np,rest-asia"
   },
   {
-   "id": "57daa244-452f-4d35-8bc7-ac117e23c4d0",
-   "name": "Radio Annapurna Nepal",
-   "stream": "https://www.hamropatro.com/api/radio/stream/34",
+   "id": "7c738df1-a57e-433f-bb48-7cae94edd73e",
+   "name": "Nepali Sanchar Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/160",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "8620f316-926d-4696-ba8a-90294c9612e2",
+   "name": "Nepali Online Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/1754975892132",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -299,17 +291,9 @@
    "tags": ""
   },
   {
-   "id": "a6cc118a-9941-4e39-8d77-fc91e257abb9",
-   "name": "Napho Radio FM 88.25",
-   "stream": "https://radio11.plathong.net/7136/;stream.mp3",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "1a797814-993b-45e1-b93b-54ee56cf86e2",
-   "name": "Sumiran FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5132813491765248",
+   "id": "b76fedcc-e49a-48b9-a091-ca54ffae81bf",
+   "name": "Radio Jugar FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5098565154111488",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -347,6 +331,70 @@
    "tags": ""
   },
   {
+   "id": "90ec4b05-a21e-4069-b871-b83b3155a5ba",
+   "name": "Radio Sarangi (Pokhara) (101.3 Mhz)",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5666633592864768",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "938804f1-04da-46ee-90ec-0a42b223b5f8",
+   "name": "Radio Namaste (Ghorahi Dang)",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5676250880278528",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "ecb9571d-4470-4695-a6b5-63c98b888f9a",
+   "name": "Radio Bhimeshwar",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5686949836750848",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "45917824-e32c-4a59-a356-582501c5d8fe",
+   "name": "Radio Comedy Champion",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5694556735537152",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "014d0669-85ca-4278-87c2-2d5efce9e6b1",
+   "name": "Hajurko Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5718242976858112",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "2af78431-a387-401a-813f-1ad1ede8265b",
+   "name": "Nsanchar Online Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5729629102931968",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "1be28981-9c31-4bae-b167-19137409f41b",
+   "name": "24 Asal Sathi Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5731129271255040",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "5b6b2fb8-015f-44da-9648-8f47e4aa74e9",
+   "name": "Online Radio Darpan",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5752453079236608",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
    "id": "5f363813-6a9b-45ed-bb2d-41ae7c80b144",
    "name": "Rautahat FM",
    "stream": "https://www.hamropatro.com/api/radio/stream/5753165192364032",
@@ -363,17 +411,17 @@
    "tags": ""
   },
   {
-   "id": "076ba979-9cd6-43d4-813f-a6647eccc104",
-   "name": "Newa FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/624",
+   "id": "967553fd-2cf5-46f2-b068-891599c6f47c",
+   "name": "NepalBodh",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5762972326559744",
    "favicon": "",
    "city": "",
    "tags": ""
   },
   {
-   "id": "f0f976ed-9e7a-4cb5-b998-02588569f130",
-   "name": "Radio Kalaiya",
-   "stream": "https://www.hamropatro.com/api/radio/stream/638",
+   "id": "076ba979-9cd6-43d4-813f-a6647eccc104",
+   "name": "Newa FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/624",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -387,60 +435,20 @@
    "tags": "cdc,education,fda,health,nepali,news,public health,who"
   },
   {
+   "id": "36d94d0a-c866-4e06-bbc2-3cf6f7dddea3",
+   "name": "KOOL FM 90.3",
+   "stream": "https://streaming.softnep.net:10944/;stream.nsv&type=mp3&volume=70",
+   "favicon": "https://www.kool903.com/themes/kool903/images/logo.png?v=1.1",
+   "city": "Kathmandu",
+   "tags": ""
+  },
+  {
    "id": "fa1859bd-4a8d-4ca3-9144-96c6475ac887",
    "name": "रेडियो हिमालय",
    "stream": "https://live.itech.host/himalayaradio",
    "favicon": "",
    "city": "",
    "tags": "nepali evergreen"
-  },
-  {
-   "id": "88e2eb2e-19ba-4f61-90c1-2559361166cd",
-   "name": "Chitwan Radio Network",
-   "stream": "https://www.hamropatro.com/api/radio/stream/123",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "a834bf41-d2f9-42e9-ba0f-c685fb46c66d",
-   "name": "Radio Mirmire",
-   "stream": "https://www.hamropatro.com/api/radio/stream/23",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "60227a9f-5496-4ea1-8719-438e7d99a743",
-   "name": "Unique FM (97.6 MHz)",
-   "stream": "https://www.hamropatro.com/api/radio/stream/360",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "f56f958e-a34a-496a-b2ef-30d85b798e53",
-   "name": "Music Joy Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/373",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "954ff8df-6000-443b-b139-b4a8ab4da720",
-   "name": "Image News",
-   "stream": "https://www.hamropatro.com/api/radio/stream/439",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "8782443c-995a-479b-88b9-64e8297afb2e",
-   "name": "Kingdom Voice FM",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5096889982648320",
-   "favicon": "",
-   "city": "",
-   "tags": ""
   }
  ]
 }
