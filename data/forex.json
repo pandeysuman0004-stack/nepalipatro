@@ -1,8 +1,8 @@
 {
  "source": "नेपाल राष्ट्र बैंक",
  "sourceUrl": "https://www.nrb.org.np/forex/",
- "rateDate": "2026-12-10",
- "fetchedAt": "2026-12-10T06:51:11.712Z",
+ "rateDate": "2026-12-11",
+ "fetchedAt": "2026-12-11T00:07:14.658Z",
  "items": [
   {
    "iso3": "INR",
@@ -16,120 +16,120 @@
    "iso3": "USD",
    "name": "U.S. Dollar",
    "unit": 1,
-   "buy": 147.76,
-   "sell": 148.36,
+   "buy": 148.13,
+   "sell": 148.73,
    "prevBuy": 147.76
   },
   {
    "iso3": "EUR",
    "name": "European Euro",
    "unit": 1,
-   "buy": 160.59,
-   "sell": 161.24,
-   "prevBuy": 160.32
+   "buy": 160.96,
+   "sell": 161.61,
+   "prevBuy": 160.59
   },
   {
    "iso3": "GBP",
    "name": "UK Pound Sterling",
    "unit": 1,
-   "buy": 192.45,
-   "sell": 193.23,
-   "prevBuy": 192.01
+   "buy": 193.07,
+   "sell": 193.85,
+   "prevBuy": 192.45
   },
   {
    "iso3": "CHF",
    "name": "Swiss Franc",
    "unit": 1,
-   "buy": 172.88,
-   "sell": 173.58,
-   "prevBuy": 172.76
+   "buy": 172.55,
+   "sell": 173.24,
+   "prevBuy": 172.88
   },
   {
    "iso3": "AUD",
    "name": "Australian Dollar",
    "unit": 1,
-   "buy": 97.34,
-   "sell": 97.73,
-   "prevBuy": 97.13
+   "buy": 97.53,
+   "sell": 97.92,
+   "prevBuy": 97.34
   },
   {
    "iso3": "CAD",
    "name": "Canadian Dollar",
    "unit": 1,
-   "buy": 103.67,
-   "sell": 104.09,
-   "prevBuy": 103.64
+   "buy": 103.48,
+   "sell": 103.9,
+   "prevBuy": 103.67
   },
   {
    "iso3": "SGD",
    "name": "Singapore Dollar",
    "unit": 1,
-   "buy": 114.22,
-   "sell": 114.68,
+   "buy": 114.59,
+   "sell": 115.06,
    "prevBuy": 114.22
   },
   {
    "iso3": "JPY",
    "name": "Japanese Yen",
    "unit": 10,
-   "buy": 9.17,
-   "sell": 9.2,
-   "prevBuy": 9.2
+   "buy": 9.2,
+   "sell": 9.23,
+   "prevBuy": 9.17
   },
   {
    "iso3": "CNY",
    "name": "Chinese Yuan",
    "unit": 1,
-   "buy": 22.14,
-   "sell": 22.23,
+   "buy": 22.2,
+   "sell": 22.29,
    "prevBuy": 22.14
   },
   {
    "iso3": "SAR",
    "name": "Saudi Arabian Riyal",
    "unit": 1,
-   "buy": 39.35,
-   "sell": 39.51,
-   "prevBuy": 39.36
+   "buy": 39.45,
+   "sell": 39.61,
+   "prevBuy": 39.35
   },
   {
    "iso3": "QAR",
    "name": "Qatari Riyal",
    "unit": 1,
-   "buy": 40.56,
-   "sell": 40.73,
-   "prevBuy": 40.53
+   "buy": 40.65,
+   "sell": 40.82,
+   "prevBuy": 40.56
   },
   {
    "iso3": "THB",
    "name": "Thai Baht",
    "unit": 1,
-   "buy": 4.35,
-   "sell": 4.37,
-   "prevBuy": 4.36
+   "buy": 4.37,
+   "sell": 4.39,
+   "prevBuy": 4.35
   },
   {
    "iso3": "AED",
    "name": "UAE Dirham",
    "unit": 1,
-   "buy": 40.23,
-   "sell": 40.39,
+   "buy": 40.33,
+   "sell": 40.49,
    "prevBuy": 40.23
   },
   {
    "iso3": "MYR",
    "name": "Malaysian Ringgit",
    "unit": 1,
-   "buy": 35.75,
-   "sell": 35.89,
-   "prevBuy": 35.67
+   "buy": 35.72,
+   "sell": 35.86,
+   "prevBuy": 35.75
   },
   {
    "iso3": "KRW",
    "name": "South Korean Won",
    "unit": 100,
-   "buy": 11.19,
-   "sell": 11.23,
+   "buy": 11.21,
+   "sell": 11.26,
    "prevBuy": 11.19
   },
   {
@@ -138,46 +138,46 @@
    "unit": 1,
    "buy": 14.28,
    "sell": 14.34,
-   "prevBuy": 14.26
+   "prevBuy": 14.28
   },
   {
    "iso3": "DKK",
    "name": "Danish Kroner",
    "unit": 1,
-   "buy": 21.49,
-   "sell": 21.57,
-   "prevBuy": 21.45
+   "buy": 21.53,
+   "sell": 21.62,
+   "prevBuy": 21.49
   },
   {
    "iso3": "HKD",
    "name": "Hong Kong Dollar",
    "unit": 1,
-   "buy": 18.87,
-   "sell": 18.95,
+   "buy": 18.91,
+   "sell": 18.99,
    "prevBuy": 18.87
   },
   {
    "iso3": "KWD",
    "name": "Kuwaity Dinar",
    "unit": 1,
-   "buy": 477.57,
-   "sell": 479.51,
+   "buy": 478.77,
+   "sell": 480.7,
    "prevBuy": 477.57
   },
   {
    "iso3": "BHD",
    "name": "Bahrain Dinar",
    "unit": 1,
-   "buy": 391.91,
-   "sell": 393.5,
-   "prevBuy": 391.88
+   "buy": 392.89,
+   "sell": 394.48,
+   "prevBuy": 391.91
   },
   {
    "iso3": "OMR",
    "name": "Omani Rial",
    "unit": 1,
-   "buy": 383.78,
-   "sell": 385.34,
+   "buy": 384.74,
+   "sell": 386.3,
    "prevBuy": 383.78
   }
  ]
