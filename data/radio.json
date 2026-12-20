@@ -1,15 +1,7 @@
 {
  "source": "radio-browser.info",
- "fetchedAt": "2026-12-20T19:19:17.640Z",
+ "fetchedAt": "2026-12-20T23:31:06.097Z",
  "items": [
-  {
-   "id": "9620e2a3-0601-11e8-ae97-52543be04c81",
-   "name": "Kalika FM 95.2 FM",
-   "stream": "https://streaming.softnep.net:10828/stream",
-   "favicon": "https://www.kalikanews.com/themes/kalikanews/images/favicon.png",
-   "city": "",
-   "tags": ""
-  },
   {
    "id": "bf97c17e-5fda-4420-83ad-7ae423324467",
    "name": "Hits FM 91.2",
@@ -17,6 +9,14 @@
    "favicon": "",
    "city": "Bagmati",
    "tags": "music"
+  },
+  {
+   "id": "9620e2a3-0601-11e8-ae97-52543be04c81",
+   "name": "Kalika FM 95.2 FM",
+   "stream": "https://streaming.softnep.net:10828/stream",
+   "favicon": "https://www.kalikanews.com/themes/kalikanews/images/favicon.png",
+   "city": "",
+   "tags": ""
   },
   {
    "id": "d9b11ab6-74f0-4be0-a104-2e68c1ee3c4f",
@@ -67,18 +67,18 @@
    "tags": ""
   },
   {
+   "id": "1dbce3bb-8002-42b3-923d-fa3f25cf2f1d",
+   "name": "Radio Himalaya",
+   "stream": "https://live.itech.host/himalayaradio?1588276425741",
+   "favicon": "http://img.sedoparking.com/templates/logos/sedo_logo.png",
+   "city": "",
+   "tags": "himalaya,nepal"
+  },
+  {
    "id": "6852f6c3-f0a4-4f74-87b3-63c566d4e953",
    "name": "Swadesh FM",
    "stream": "https://radio.garden/api/ara/content/listen/ApPqIXdm/channel.mp3?1700834587158",
    "favicon": "https://www.hamropatro.com/favicon.ico",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "d8764a21-8dc3-453b-89d3-70671f691555",
-   "name": "24 Nepali Online Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5648733377134592",
-   "favicon": "",
    "city": "",
    "tags": ""
   },
@@ -91,20 +91,12 @@
    "tags": ""
   },
   {
-   "id": "1dbce3bb-8002-42b3-923d-fa3f25cf2f1d",
-   "name": "Radio Himalaya",
-   "stream": "https://live.itech.host/himalayaradio?1588276425741",
-   "favicon": "http://img.sedoparking.com/templates/logos/sedo_logo.png",
+   "id": "d8764a21-8dc3-453b-89d3-70671f691555",
+   "name": "24 Nepali Online Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5648733377134592",
+   "favicon": "",
    "city": "",
-   "tags": "himalaya,nepal"
-  },
-  {
-   "id": "3e78590f-ab9c-4e13-a512-189a17a54965",
-   "name": "CIN Khabar",
-   "stream": "https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60",
-   "favicon": "https://www.cinkhabar.com/themes/cinkhabar/images/favicon.png",
-   "city": "Bagmati",
-   "tags": "entertainment,news,pop,talk"
+   "tags": ""
   },
   {
    "id": "6fe1411f-9aa6-42d1-a1ee-02ac2e6d0941",
@@ -115,12 +107,12 @@
    "tags": "classical,news"
   },
   {
-   "id": "8620f316-926d-4696-ba8a-90294c9612e2",
-   "name": "Nepali Online Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/1754975892132",
-   "favicon": "",
-   "city": "",
-   "tags": ""
+   "id": "3e78590f-ab9c-4e13-a512-189a17a54965",
+   "name": "CIN Khabar",
+   "stream": "https://streaming.softnep.net:10996/;stream.nsv&type=mp3&volume=60",
+   "favicon": "https://www.cinkhabar.com/themes/cinkhabar/images/favicon.png",
+   "city": "Bagmati",
+   "tags": "entertainment,news,pop,talk"
   },
   {
    "id": "6c0eecb0-e8bf-44ce-9c7b-17eca6d95b8c",
@@ -139,9 +131,9 @@
    "tags": "nepali evergreen"
   },
   {
-   "id": "57daa244-452f-4d35-8bc7-ac117e23c4d0",
-   "name": "Radio Annapurna Nepal",
-   "stream": "https://www.hamropatro.com/api/radio/stream/34",
+   "id": "8620f316-926d-4696-ba8a-90294c9612e2",
+   "name": "Nepali Online Radio",
+   "stream": "https://www.hamropatro.com/api/radio/stream/1754975892132",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -179,6 +171,14 @@
    "tags": ""
   },
   {
+   "id": "57daa244-452f-4d35-8bc7-ac117e23c4d0",
+   "name": "Radio Annapurna Nepal",
+   "stream": "https://www.hamropatro.com/api/radio/stream/34",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
    "id": "aad6d1bf-8327-4670-bbbc-f8e3e88cea3a",
    "name": "Dhadkan fm 91.8 MHz",
    "stream": "https://stream.hamropatro.com/8112",
@@ -195,9 +195,9 @@
    "tags": ""
   },
   {
-   "id": "d5b88768-385c-443f-8f86-af45f96b8b37",
-   "name": "Radio Sambridha Nepal (Nesdo Fm) (92.6)",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5712961207271424",
+   "id": "680b7512-e8f8-4ab9-9922-57479b828d58",
+   "name": "Music City",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5685532208136192",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -209,6 +209,14 @@
    "favicon": "",
    "city": "",
    "tags": ""
+  },
+  {
+   "id": "450a9b4b-4901-49fb-b0ef-a6e02d3269b8",
+   "name": "Times FM",
+   "stream": "https://astream.nepalipatro.com.np:8119/index.html",
+   "favicon": "https://ui-avatars.com/api/?name=Times+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+   "city": "",
+   "tags": "nepal,np,rest-asia"
   },
   {
    "id": "f43b1dad-cf6c-4bcb-876b-9db76bcf5ebd",
@@ -235,30 +243,6 @@
    "tags": ""
   },
   {
-   "id": "680b7512-e8f8-4ab9-9922-57479b828d58",
-   "name": "Music City",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5685532208136192",
-   "favicon": "",
-   "city": "",
-   "tags": ""
-  },
-  {
-   "id": "7f77cd2c-6dfc-41ae-848a-d3c211586efd",
-   "name": "Radio Rodhi",
-   "stream": "https://stream.hamropatro.com/8661",
-   "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhamropatro.com&size=128",
-   "city": "",
-   "tags": "nepal,np,rest-asia"
-  },
-  {
-   "id": "450a9b4b-4901-49fb-b0ef-a6e02d3269b8",
-   "name": "Times FM",
-   "stream": "https://astream.nepalipatro.com.np:8119/index.html",
-   "favicon": "https://ui-avatars.com/api/?name=Times+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-   "city": "",
-   "tags": "nepal,np,rest-asia"
-  },
-  {
    "id": "37951642-6a7a-446e-aabd-60178060b726",
    "name": "Music Maithili",
    "stream": "https://www.hamropatro.com/api/radio/stream/1754975476345",
@@ -278,6 +262,22 @@
    "id": "a6cc118a-9941-4e39-8d77-fc91e257abb9",
    "name": "Napho Radio FM 88.25",
    "stream": "https://radio11.plathong.net/7136/;stream.mp3",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
+   "id": "7f77cd2c-6dfc-41ae-848a-d3c211586efd",
+   "name": "Radio Rodhi",
+   "stream": "https://stream.hamropatro.com/8661",
+   "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhamropatro.com&size=128",
+   "city": "",
+   "tags": "nepal,np,rest-asia"
+  },
+  {
+   "id": "d5b88768-385c-443f-8f86-af45f96b8b37",
+   "name": "Radio Sambridha Nepal (Nesdo Fm) (92.6)",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5712961207271424",
    "favicon": "",
    "city": "",
    "tags": ""
@@ -321,6 +321,14 @@
    "favicon": "",
    "city": "",
    "tags": ""
+  },
+  {
+   "id": "bdc1aca4-7be6-472b-8043-35bc525d493d",
+   "name": "Radio Amargadhi",
+   "stream": "https://live.itech.host:8927/stream",
+   "favicon": "https://ui-avatars.com/api/?name=Radio+Amargadhi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+   "city": "",
+   "tags": "nepal,np,rest-asia"
   },
   {
    "id": "0f35fc23-2196-4da8-ad2e-b95137db4805",
@@ -387,6 +395,14 @@
    "tags": ""
   },
   {
+   "id": "f464b458-d23f-4e2f-b167-86eb2394b440",
+   "name": "Afno FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/301",
+   "favicon": "",
+   "city": "",
+   "tags": ""
+  },
+  {
    "id": "4ef73e6d-e17d-4b80-8e78-5e10b8ddb565",
    "name": "Makalu FM",
    "stream": "https://www.hamropatro.com/api/radio/stream/318",
@@ -395,33 +411,17 @@
    "tags": ""
   },
   {
-   "id": "bdc1aca4-7be6-472b-8043-35bc525d493d",
-   "name": "Radio Amargadhi",
-   "stream": "https://live.itech.host:8927/stream",
-   "favicon": "https://ui-avatars.com/api/?name=Radio+Amargadhi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-   "city": "",
-   "tags": "nepal,np,rest-asia"
-  },
-  {
-   "id": "11d753a9-8286-468d-ac96-1558f4437d7d",
-   "name": "Radio Suseli",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5637666806693888",
+   "id": "b36f7c22-2678-4338-8100-dfc7afe5c8e5",
+   "name": "Daman FM",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5118707611205632",
    "favicon": "",
    "city": "",
    "tags": ""
   },
   {
-   "id": "a7f92bf5-1d15-4916-85cd-6acc440d8ede",
-   "name": "Radio Resunga",
-   "stream": "https://live.itech.host:3260/stream",
-   "favicon": "https://ui-avatars.com/api/?name=Radio+Resunga&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
-   "city": "",
-   "tags": "nepal,np,rest-asia"
-  },
-  {
-   "id": "014d0669-85ca-4278-87c2-2d5efce9e6b1",
-   "name": "Hajurko Radio",
-   "stream": "https://www.hamropatro.com/api/radio/stream/5718242976858112",
+   "id": "11d753a9-8286-468d-ac96-1558f4437d7d",
+   "name": "Radio Suseli",
+   "stream": "https://www.hamropatro.com/api/radio/stream/5637666806693888",
    "favicon": "",
    "city": "",
    "tags": ""
