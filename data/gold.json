@@ -1,32 +1,32 @@
 {
  "source": "नेपाल सुनचाँदी व्यवसायी महासंघ (FENEGOSIDA)",
  "sourceUrl": "https://www.fenegosida.org",
- "rateDate": "2026-12-21T04:50:41.922+00:00",
- "prevDate": "2026-12-20T04:41:08.22+00:00",
- "fetchedAt": "2026-12-22T03:54:46.014Z",
+ "rateDate": "2026-12-22T04:56:35.297+00:00",
+ "prevDate": "2026-12-21T04:50:41.922+00:00",
+ "fetchedAt": "2026-12-22T11:31:42.351Z",
  "items": [
   {
    "key": "gold",
    "name": "छापावाल सुन",
    "tola": {
-    "rate": 248100,
-    "prev": 248200
+    "rate": 245100,
+    "prev": 248100
    },
    "gram10": {
-    "rate": 212705,
-    "prev": 212790
+    "rate": 210135,
+    "prev": 212705
    }
   },
   {
    "key": "silver",
    "name": "चाँदी",
    "tola": {
-    "rate": 3150,
-    "prev": 3140
+    "rate": 3060,
+    "prev": 3150
    },
    "gram10": {
-    "rate": 2700.5,
-    "prev": 2692
+    "rate": 2623.5,
+    "prev": 2700.5
    }
   }
  ]
