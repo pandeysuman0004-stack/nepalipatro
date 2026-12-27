@@ -1,8 +1,8 @@
 {
  "source": "नेपाल राष्ट्र बैंक",
  "sourceUrl": "https://www.nrb.org.np/forex/",
- "rateDate": "2026-12-27",
- "fetchedAt": "2026-12-27T14:31:16.462Z",
+ "rateDate": "2026-12-28",
+ "fetchedAt": "2026-12-27T19:43:13.097Z",
  "items": [
   {
    "iso3": "INR",
@@ -32,8 +32,8 @@
    "iso3": "GBP",
    "name": "UK Pound Sterling",
    "unit": 1,
-   "buy": 189.89,
-   "sell": 190.66,
+   "buy": 189.94,
+   "sell": 190.71,
    "prevBuy": 189.89
   },
   {
@@ -64,16 +64,16 @@
    "iso3": "SGD",
    "name": "Singapore Dollar",
    "unit": 1,
-   "buy": 114.23,
-   "sell": 114.69,
+   "buy": 114.26,
+   "sell": 114.73,
    "prevBuy": 114.23
   },
   {
    "iso3": "JPY",
    "name": "Japanese Yen",
    "unit": 10,
-   "buy": 9.17,
-   "sell": 9.21,
+   "buy": 9.16,
+   "sell": 9.2,
    "prevBuy": 9.17
   },
   {
@@ -105,7 +105,7 @@
    "name": "Thai Baht",
    "unit": 1,
    "buy": 4.36,
-   "sell": 4.38,
+   "sell": 4.37,
    "prevBuy": 4.36
   },
   {
@@ -128,16 +128,16 @@
    "iso3": "KRW",
    "name": "South Korean Won",
    "unit": 100,
-   "buy": 11.12,
-   "sell": 11.17,
+   "buy": 11.13,
+   "sell": 11.18,
    "prevBuy": 11.12
   },
   {
    "iso3": "SEK",
    "name": "Swedish Kroner",
    "unit": 1,
-   "buy": 14.14,
-   "sell": 14.2,
+   "buy": 14.13,
+   "sell": 14.19,
    "prevBuy": 14.14
   },
   {
